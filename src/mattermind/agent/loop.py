@@ -8,7 +8,7 @@ import time
 from collections.abc import Callable
 from typing import Any, cast
 
-import orjson
+import meteorjson as orjson
 from openai import AsyncOpenAI, DefaultAsyncHttpx2Client
 from openai.types.chat import (
     ChatCompletionMessageParam,

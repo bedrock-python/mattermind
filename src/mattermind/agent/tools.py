@@ -6,7 +6,7 @@ import logging
 import re
 from typing import Any
 
-import orjson
+import meteorjson as orjson
 
 from mattermind.agent.state import AgentState
 from mattermind.config.models import AgentConfig
