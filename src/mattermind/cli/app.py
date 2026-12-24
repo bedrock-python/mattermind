@@ -7,7 +7,7 @@ import traceback
 from pathlib import Path
 from typing import Annotated, Any
 
-import orjson
+import meteorjson as orjson
 import typer
 import yaml
 from openai import AsyncOpenAI, DefaultAsyncHttpx2Client
