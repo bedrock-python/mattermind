@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/bedrock-python/mattermind/compare/mattermind-v0.2.2...mattermind-v0.2.3) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** replace orjson with the patched fork meteorjson ([#94](https://github.com/bedrock-python/mattermind/issues/94)) ([229fcb4](https://github.com/bedrock-python/mattermind/commit/229fcb4eb21479328aaece3021aa9ae6a6be9eeb))
+
 ## [0.2.2](https://github.com/bedrock-python/mattermind/compare/mattermind-v0.2.1...mattermind-v0.2.2) (2026-10-07)
 
 
