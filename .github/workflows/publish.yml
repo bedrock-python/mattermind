@@ -41,10 +41,8 @@ jobs:
 
       # The tag names a commit; it is never the ref this run starts from. It has
       # to be on master, and the version it carries has to be the one committed
-      # in __version__.py and in pyproject.toml -- the artifacts are built with
-      # pyproject.toml's static version, which Release Please bumps together with
-      # __version__.py, so a tag that disagrees with either is a mistake to stop
-      # on, not to paper over.
+      # in __version__.py -- the artifacts are built from that file, so a tag
+      # that disagrees with it is a mistake to stop on, not to paper over.
       - name: Resolve the release tag
         id: release
         env:
@@ -91,11 +89,6 @@ jobs:
           COMMITTED=$(git show "$SHA:$VERSION_FILE" | sed -n 's/^__version__ = "\([^"]*\)".*/\1/p')
           if [ "$COMMITTED" != "$VERSION" ]; then
             echo "::error::$TAG is version $VERSION, but $VERSION_FILE at $SHA says '$COMMITTED'"
-            exit 1
-          fi
-          BUILT=$(git show "$SHA:pyproject.toml" | sed -n 's/^version = "\([^"]*\)".*/\1/p')
-          if [ "$BUILT" != "$VERSION" ]; then
-            echo "::error::$TAG is version $VERSION, but pyproject.toml at $SHA says '$BUILT'"
             exit 1
           fi
 

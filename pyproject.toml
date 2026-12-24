@@ -1,6 +1,6 @@
 [project]
 name = "mattermind"
-version = "0.2.3"
+dynamic = ["version"]
 description = "Ask questions about your Mattermost workspace using natural language"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -66,6 +66,9 @@ link-mode = "copy"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/mattermind/__version__.py"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/mattermind"]
