@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/bedrock-python/mattermind/compare/mattermind-v0.2.3...mattermind-v0.3.0) (2026-12-29)
+
+
+### Features
+
+* support Python 3.15 ([#102](https://github.com/bedrock-python/mattermind/issues/102)) ([4ea321a](https://github.com/bedrock-python/mattermind/commit/4ea321a7b2ea6041bde78da6a80b856eae6b8d8f))
+
 ## [0.2.3](https://github.com/bedrock-python/mattermind/compare/mattermind-v0.2.2...mattermind-v0.2.3) (2026-12-24)
 
 
