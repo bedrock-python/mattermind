@@ -14,7 +14,7 @@
 | Install dependencies | `make install` (`uv sync --extra dev`). `dev` and `docs` are extras, not dependency groups. Then install the hooks: `uv run pre-commit install --hook-type pre-commit --hook-type commit-msg`. |
 | Format | `make fmt`: `uv run ruff format src/ tests/`, then `uv run ruff check --fix src/ tests/` |
 | Lint and type-check | `make check`: `uv run ruff check src/ tests/`, `uv run ruff format --check src/ tests/`, `uv run mypy src/`. CI's lint job runs the same three. |
-| Test | `make test` runs `uv run pytest -m unit` with coverage and `--cov-fail-under=80`. `make test-unit` runs the same tests without coverage. CI runs the unit tests with the same coverage threshold on Python 3.12, 3.13 and 3.14. |
+| Test | `make test` runs `uv run pytest -m unit` with coverage and `--cov-fail-under=80`. `make test-unit` runs the same tests without coverage. CI runs the unit tests with the same coverage threshold on Python 3.12, 3.13, 3.14 and 3.15. |
 | Run locally | `uv run mattermind --help` and `uv run mattermind version` need nothing. `uv run mattermind ask "<question>"`, `chat`, `teams` and `config validate` need a Mattermost server and an LLM endpoint, set in `~/.config/mattermind/config.yaml`, in `MATTERMIND_*` variables or in a file given with `-c <path>` (see `config.example.yaml`). The docs: `make docs-serve`. |
 | Stop the local run | Ctrl+C. It ends `ask`, `make docs-serve` and the `chat` TUI. In the TUI, Escape cancels only the running query. |
 
